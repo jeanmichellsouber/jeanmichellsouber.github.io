@@ -25,7 +25,7 @@ Error generating stack: `+f.message+`
       background-color: red;
     }
   }
-`,E7=({options:e,...t})=>G.jsx(P7,{defaultValue:e.find(n=>n.selected)?.value,...t,children:e.map(n=>G.jsx("option",{value:n.value,children:n.label},n.value))}),ed=(e,t)=>e.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,t).replace(/^[-]+|[-]+$/g,""),ow=e=>{navigator.clipboard.writeText(e).catch(t=>{console.error("Could not copy text: ",t)})},aw=60,R7=Ea.header`
+`,E7=({options:e,...t})=>G.jsx(P7,{defaultValue:e.find(n=>n.selected)?.value,...t,children:e.map(n=>G.jsx("option",{value:n.value,children:n.label},n.value))}),ed=(e,t)=>e.trim().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-zA-Z0-9]+/g,t).replace(/^[-]+|[-]+$/g,""),ow=e=>{navigator.clipboard.writeText(e).catch(t=>{console.error("Could not copy text: ",t)})},aw=60,R7=Ea.header`
   height: ${aw}px;
   width: 100%;
   display: flex;
